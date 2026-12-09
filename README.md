@@ -1,7 +1,7 @@
 # InstructIndicTTSEval
 
 Scripts for building a filtered, paralinguistically-captioned, instruction-annotated
-subset of the **Rasa Indic TTS** test split (22 Indian languages) for TTS
+subset of the **Rasa** TTS dataset test split (22 Indian languages) for TTS
 style/instruction evaluation.
 
 The pipeline runs in stages; each script is standalone and takes `--input` /
@@ -27,11 +27,3 @@ audio folders) are produced by these scripts and are not tracked here.
 
 `gender, pitch, speed, volume, age, clarity, fluency, accent, texture, emotion,
 tone, personality`
-
-## Notes
-
-- Most model scripts expect their own conda environment (Step-Audio2, VoxCPM, etc.)
-  and read API keys from environment variables (`OPENAI_API_KEY`, `GENAI_API_KEY`,
-  `HF_TOKEN`) — no keys are stored in this repo.
-- Default data paths point at an internal workspace; override them with the
-  `--input` / `--output` / `--metadata` flags.
