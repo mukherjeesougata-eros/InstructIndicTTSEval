@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Third-party cloned benchmark (has its own git history)
+InstructTTSEval/
+
+# Local backups / superseded scripts
+Old/
+
+# Large generated data artifacts (regenerate with the scripts)
+durations.csv
+emotion.csv
+*.jsonl

@@ -1,0 +1,4 @@
+librosa
+onnxruntime
+pandas
+#google-genai
